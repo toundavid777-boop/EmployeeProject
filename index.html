@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///Users/macbook/Documents/javascript/project3.html#departments -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Management System</title>
+
+    <link rel="stylesheet" href="./Employee Management System draft_files/project3.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">E</span>
+                <h2>Employee<span>System</span></h2>
+            </div>
+
+            <p class="menu-title">MENU</p>
+
+            <nav>
+                <a href="file:///Users/macbook/Documents/javascript/project3.html#dashboard" class="nav-link active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="file:///Users/macbook/Documents/javascript/project3.html#employees" class="nav-link">
+                    <span>♙</span> Employees
+                </a>
+
+                <a href="file:///Users/macbook/Documents/javascript/project3.html#departments" class="nav-link">
+                    <span>▤</span> Departments
+                </a>
+
+                <a href="file:///Users/macbook/Documents/javascript/project3.html#settings" class="nav-link">
+                    <span>⚙</span> Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="admin-profile">
+                    <div class="avatar admin-avatar">A</div>
+                    <div>
+                        <h4>Admin User</h4>
+                        <p>Administrator</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="dashboard">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome back! Here's your employee overview.</p>
+                </div>
+
+                <div class="topbar-right">
+
+                    <input type="search" class="search-box" placeholder="Search employees...">
+
+                    <div class="avatar admin-avatar">A</div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section class="content">
+
+                <!-- SUMMARY CARDS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">♙</div>
+                        <p>Total Employees</p>
+                        <h2>05</h2>
+                        <span>All employees</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">▤</div>
+                        <p>Departments</p>
+                        <h2>04</h2>
+                        <span>Different departments</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">✓</div>
+                        <p>Active Employees</p>
+                        <h2>04</h2>
+                        <span>Currently working</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">◷</div>
+                        <p>On Leave</p>
+                        <h2>01</h2>
+                        <span>Currently on leave</span>
+                    </div>
+
+                </div>
+
+
+                <!-- EMPLOYEE TABLE -->
+                <div class="employee-section" id="employees">
+
+                    <div class="section-header">
+
+                        <div>
+                            <h2>Employee List</h2>
+                            <p>Manage and view all employees.</p>
+                        </div>
+
+                        <button class="add-btn" type="button">
+                            + Add Employee
+                        </button>
+
+                    </div>
+
+
+                    <!-- TABLE -->
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Employee ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Department</th>
+                                    <th>Position</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>EMP001</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <div class="avatar avatar-blue">JS</div>
+                                            <span>Sok Dara</span>
+                                        </div>
+                                    </td>
+                                    <td>dara@gmail.com</td>
+                                    <td>IT</td>
+                                    <td>Software Developer</td>
+                                    <td><span class="status active-status">Active</span></td>
+                                    <td>
+                                        <button class="action-btn edit-btn">Edit</button>
+                                        <button class="action-btn delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>EMP002</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <div class="avatar avatar-pink">ED</div>
+                                            <span>Nam Loly</span>
+                                        </div>
+                                    </td>
+                                    <td>loly@gmail.com</td>
+                                    <td>HR</td>
+                                    <td>HR Manager</td>
+                                    <td><span class="status active-status">Active</span></td>
+                                    <td>
+                                        <button class="action-btn edit-btn">Edit</button>
+                                        <button class="action-btn delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>EMP003</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <div class="avatar avatar-orange">MJ</div>
+                                            <span>Na theara</span>
+                                        </div>
+                                    </td>
+                                    <td>theara@gmail.com</td>
+                                    <td>Marketing</td>
+                                    <td>Marketing Officer</td>
+                                    <td><span class="status active-status">Active</span></td>
+                                    <td>
+                                        <button class="action-btn edit-btn">Edit</button>
+                                        <button class="action-btn delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>EMP004</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <div class="avatar avatar-purple">SW</div>
+                                            <span>Dy Nita</span>
+                                        </div>
+                                    </td>
+                                    <td>nita@gmail.com</td>
+                                    <td>Finance</td>
+                                    <td>Accountant</td>
+                                    <td><span class="status leave-status">On Leave</span></td>
+                                    <td>
+                                        <button class="action-btn edit-btn">Edit</button>
+                                        <button class="action-btn delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>EMP005</td>
+                                    <td>
+                                        <div class="employee-info">
+                                            <div class="avatar avatar-green">DB</div>
+                                            <span>David Brown</span>
+                                        </div>
+                                    </td>
+                                    <td>david@example.com</td>
+                                    <td>IT</td>
+                                    <td>IT Support</td>
+                                    <td><span class="status active-status">Active</span></td>
+                                    <td>
+                                        <button class="action-btn edit-btn">Edit</button>
+                                        <button class="action-btn delete-btn">Delete</button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOOTER -->
+                <footer>
+                    © 2026 EmployeeHub. All rights reserved.
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+
+</body></html>
